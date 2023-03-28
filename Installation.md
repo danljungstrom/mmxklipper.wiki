@@ -22,4 +22,4 @@ The installation of the firmware itself is the same as the regular marlin firmwa
 * Insert the SD card in to the printer and reboot. You should see a bar confirming that the firmware is being installed.
 * After installation, the screen will stop working, and you should then be able to connect to the printer using the USB connection.
 * Upload the printer.cfg, mainsail.cfg and the macros.cfg to Klipper.
-* Edit the mcu information in the printer.cfg file to match your printer serial.
+* Edit the MCU serial information in the printer.cfg file to match your printer serial.
