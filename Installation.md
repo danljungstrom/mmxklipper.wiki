@@ -7,7 +7,7 @@ Here is an example of an A to A cable:
 (Clickable image - Amazon Link)
 
 **You must block off the 5v pin** on the cable or there will be damage to the Pi or The MMX mainboard.
-<img aling=left height=240 src="https://github.com/danljungstrom/mmxklipper/blob/main/Assets/5v%20tape.jpeg?raw=true" />
+<img aling=left height=240 src="https://github.com/danljungstrom/mmxklipper/blob/main/Assets/5v%20tape.jpeg?raw=true" />  
 Since both the host and the printer sends out 5V through the USB A connection, we want to block off the 5V.
 You could cut the internal 5V cable in the USB, but an easy fix is to tape over the 5V connector. As seen in the image, putting some electical tape over the 5V will make sure that none of the devices take any damage from receiving unwanted voltage.
 
