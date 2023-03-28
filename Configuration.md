@@ -8,6 +8,6 @@ A timing belt is usually used for dual Z configurations using a single motor, si
 
 ## Removing the timing-belt.
 * Start by unscrewing the top frame by removing the 4 screws.  
-![Frame](https://github.com/danljungstrom/mmxklipper/blob/main/Assets/Top-frame.jpg?raw=true | width=350)
+<img aling=left height=350 src="https://github.com/danljungstrom/mmxklipper/blob/main/Assets/Top-frame.jpg?raw=true"/>
 * Unscrew the pulleys on both sides and remove the pulleys as well as the belt.  
 <img aling=left height=350 src="https://github.com/danljungstrom/mmxklipper/blob/main/Assets/Timing-pulleys.jpg?raw=true"/>
