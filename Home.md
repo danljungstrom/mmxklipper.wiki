@@ -13,7 +13,7 @@ USB C is on pb14/pb15 but we have not been able to make it work
 
 Its far from ready but here is whats working and whats not:
 
-### Features:
+### Features
 
 **Working**
 X&Y movement and homing  
