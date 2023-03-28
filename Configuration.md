@@ -7,7 +7,7 @@ And as you will notice, there is a Z-tilt feature enabled in Klipper. However, t
 A timing belt is usually used for dual Z configurations using a single motor, since the machine then can't self calibrate if the rods get out of sync.
 
 ## Removing the timing-belt.
-* Start by unscrewing the top frame by removing the 4 screws.
-<img aling=left height=350 src="https://github.com/raptordemon/mmxklipper/blob/main/Assets/Top-frame.jpg?raw=true"/>
-* Unscrew the pulleys on both sides and remove the pulleys as well as the belt.
+* Start by unscrewing the top frame by removing the 4 screws.  
+<img aling=left height=350 src="https://github.com/raptordemon/mmxklipper/blob/main/Assets/Top-frame.jpg?raw=true"/>  
+* Unscrew the pulleys on both sides and remove the pulleys as well as the belt.  
 <img aling=left height=350 src="https://github.com/raptordemon/mmxklipper/blob/main/Assets/Timing-pulleys.jpg?raw=true"/>
