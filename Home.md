@@ -1,5 +1,9 @@
 # Welcome to the Mingda Magician X Klipper wiki!
 
+<BR/>
+<img aling=left height=350 src="Assets/mingda-magician-x.jpg" />
+<BR/>
+
 ## About the firmware
 This is very much an alpha test and requires Klipper and GUI to be working on a Raspberry Pi or equivalent. If you have not tried klipper before; do not attempt this.  
 The MMX uses a mcu STM32F407ZET6 192k ram 512k cache 168mhz with a custom boot loader, so modifications to the klipper code were needed to make the binary.  
