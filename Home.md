@@ -15,7 +15,7 @@ Its far from ready but here is whats working and whats not:
 
 ### Features
 
-**Working**
+**Working**  
 X&Y movement and homing  
 Z motion and homing  
 Extruder & hotend  
