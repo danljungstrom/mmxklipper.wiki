@@ -14,6 +14,9 @@ You could cut the internal 5V cable in the USB, but an easy fix is to tape over 
 ## How to install
 Download the firmware file from the firmware folder. As mentioned before, UART requires more testing, so unless you are performing tests, use the USB Firmware.  
 
+To install Klipper, I recommend using Kiauh. Through Kiauh you can also find your MCU serial very easy.
+A guide to install klipper using Kiauh by ModBot can be found here: [Installing KIAUH](https://www.youtube.com/watch?v=Ib1Dd3rIE2I&t=517s)
+
 The installation of the firmware itself is the same as the regular marlin firmware updates. 
 * Rename the firmware to firmware.bin and place it on an SD Card. 
 * Insert the SD card in to the printer and reboot. You should see a bar confirming that the firmware is being installed.
