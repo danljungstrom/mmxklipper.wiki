@@ -1,7 +1,7 @@
 # Welcome to the Mingda Magician X Klipper wiki!
 
 <BR/>
-<img aling=left height=350 src="[https://github.com/raptordemon/mmxklipper/blob/main/Assets/mingda-magician-x.jpg?raw=true]"/>
+<img aling=left height=350 src="https://github.com/raptordemon/mmxklipper/blob/main/Assets/mingda-magician-x.jpg?raw=true"/>
 <BR/>
 
 ## About the firmware
